@@ -41,7 +41,7 @@ for group in ('best_flights','other_flights'):
                         'duration':offer.get('total_duration'),'stops':len(legs)-1,
                         'price':price,'plane':first.get('airplane'),
                         'class':first.get('travel_class'), 'baggage':'Niet bevestigd',
-                        'return_flight':'Niet opgehaald','origin':origin,
+                        'return_flight':'Niet opgehaald','booking_url': data.get('search_metadata',{}).get('google_flights_url') or '', 'origin':origin,
                         'outbound':outbound.isoformat(),'return':return_date.isoformat()})
 if not records:
     print('Geen vluchten gevonden; bestaande dashboarddata blijft behouden.')
