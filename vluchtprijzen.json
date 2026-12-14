@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T19:48:58.480732+00:00",
+  "checked_at": "2026-12-14T21:03:22.354688+01:00",
   "route": "AMS → BKK",
   "outbound": "2027-07-19",
   "return": "2027-08-16",
@@ -8,7 +8,7 @@
     "children": 2
   },
   "currency": "EUR",
-  "price_scope": "Getoonde retourindicatie voor de opgegeven zoekopdracht; terugvlucht niet afzonderlijk geverifieerd",
+  "price_scope": "Prijsindicaties per datumcombinatie; terugvlucht niet afzonderlijk bevestigd",
   "offers": [
     {
       "airline": "THAI",
@@ -17,11 +17,14 @@
       "arrival": "2027-07-20 06:35",
       "duration": 680,
       "stops": 0,
-      "price": 5536,
+      "price": 5538,
       "plane": "Airbus A350",
       "class": "Economy",
       "baggage": "Niet bevestigd",
-      "return_flight": "Niet opgehaald"
+      "return_flight": "Niet opgehaald",
+      "origin": "AMS",
+      "outbound": "2027-07-19",
+      "return": "2027-08-16"
     },
     {
       "airline": "KLM",
@@ -30,19 +33,28 @@
       "arrival": "2027-07-20 09:30",
       "duration": 675,
       "stops": 0,
-      "price": 7653,
+      "price": 7643,
       "plane": "Boeing 777",
       "class": "Economy",
       "baggage": "Niet bevestigd",
-      "return_flight": "Niet opgehaald"
+      "return_flight": "Niet opgehaald",
+      "origin": "AMS",
+      "outbound": "2027-07-19",
+      "return": "2027-08-16"
     }
   ],
   "price_insights": {
-    "lowest_price": 5536,
+    "lowest_price": 5538,
     "price_level": "typical",
     "typical_price_range": [
       4850,
       6300
     ]
+  },
+  "last_scan": {
+    "origin": "AMS",
+    "outbound": "2027-07-19",
+    "return": "2027-08-16",
+    "offers": 2
   }
 }
