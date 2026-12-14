@@ -1,31 +1,24 @@
 name: Test SerpApi vluchtprijzen
-
 on:
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   test:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Repository ophalen
-        uses: actions/checkout@v4
-
-      - name: Python installeren
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
       - name: Test een retourcombinatie
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python test_serpapi.py
-
-      - name: Bewaar testresultaat
+      - name: Bewaar testresultaten
         uses: actions/upload-artifact@v4
         with:
-          name: serpapi-testresultaat
-          path: serpapi-testresultaat.json
+          name: serpapi-testresultaten
+          path: |
+            serpapi-testresultaat.json
+            serpapi-vluchtgegevens.json
