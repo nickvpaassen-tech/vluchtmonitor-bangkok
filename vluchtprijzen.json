@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-14T19:48:58.480732+00:00",
+  "route": "AMS → BKK",
+  "outbound": "2027-07-19",
+  "return": "2027-08-16",
+  "passengers": {
+    "adults": 2,
+    "children": 2
+  },
+  "currency": "EUR",
+  "price_scope": "Getoonde retourindicatie voor de opgegeven zoekopdracht; terugvlucht niet afzonderlijk geverifieerd",
+  "offers": [
+    {
+      "airline": "THAI",
+      "number": "TG 937",
+      "departure": "2027-07-19 14:15",
+      "arrival": "2027-07-20 06:35",
+      "duration": 680,
+      "stops": 0,
+      "price": 5536,
+      "plane": "Airbus A350",
+      "class": "Economy",
+      "baggage": "Niet bevestigd",
+      "return_flight": "Niet opgehaald"
+    },
+    {
+      "airline": "KLM",
+      "number": "KL 843",
+      "departure": "2027-07-19 17:15",
+      "arrival": "2027-07-20 09:30",
+      "duration": 675,
+      "stops": 0,
+      "price": 7653,
+      "plane": "Boeing 777",
+      "class": "Economy",
+      "baggage": "Niet bevestigd",
+      "return_flight": "Niet opgehaald"
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 5536,
+    "price_level": "typical",
+    "typical_price_range": [
+      4850,
+      6300
+    ]
+  }
+}
