@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T21:03:22.354688+01:00",
+  "checked_at": "2026-12-15T10:15:39.079373+01:00",
   "route": "AMS → BKK",
   "outbound": "2027-07-19",
   "return": "2027-08-16",
@@ -24,6 +24,42 @@
       "return_flight": "Niet opgehaald",
       "origin": "AMS",
       "outbound": "2027-07-19",
+      "return": "2027-08-16"
+    },
+    {
+      "airline": "THAI",
+      "number": "TG 937",
+      "departure": "2027-07-20 14:15",
+      "arrival": "2027-07-21 06:35",
+      "duration": 680,
+      "stops": 0,
+      "price": 5538,
+      "plane": "Airbus A350",
+      "class": "Economy",
+      "baggage": "Niet bevestigd",
+      "return_flight": "Niet opgehaald",
+      "departure_token": "WyJDalJJZGpCSlNtRlVaek5SYURoQlJrRldibEZDUnkwdExTMHRMUzB0TFc5NVptNDFOMEZCUVVGQlIzTm9RbFJ6VFhGdU5HZEJFZ1ZVUnprek54b0xDSVRtSVJBQ0dnTkZWVkk0SEhDU3BTUT0iLFtbIkFNUyIsIjIwMjctMDctMjAiLCJCS0siLG51bGwsIlRHIiwiOTM3Il1dXQ==",
+      "booking_token": null,
+      "origin": "AMS",
+      "outbound": "2027-07-20",
+      "return": "2027-08-16"
+    },
+    {
+      "airline": "KLM",
+      "number": "KL 843",
+      "departure": "2027-07-20 17:15",
+      "arrival": "2027-07-21 09:30",
+      "duration": 675,
+      "stops": 0,
+      "price": 6525,
+      "plane": "Boeing 777",
+      "class": "Economy",
+      "baggage": "Niet bevestigd",
+      "return_flight": "Niet opgehaald",
+      "departure_token": "WyJDalJJZGpCSlNtRlVaek5SYURoQlJrRldibEZDUnkwdExTMHRMUzB0TFc5NVptNDFOMEZCUVVGQlIzTm9RbFJ6VFhGdU5HZEJFZ1ZMVERnME14b0xDSVRwSnhBQ0dnTkZWVkk0SEhDQzRTbz0iLFtbIkFNUyIsIjIwMjctMDctMjAiLCJCS0siLG51bGwsIktMIiwiODQzIl1dXQ==",
+      "booking_token": null,
+      "origin": "AMS",
+      "outbound": "2027-07-20",
       "return": "2027-08-16"
     },
     {
@@ -53,7 +89,7 @@
   },
   "last_scan": {
     "origin": "AMS",
-    "outbound": "2027-07-19",
+    "outbound": "2027-07-20",
     "return": "2027-08-16",
     "offers": 2
   }
